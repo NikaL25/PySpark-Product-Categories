@@ -18,6 +18,7 @@ This project demonstrates how to use PySpark to join products with categories an
    git clone https://github.com/NikaL25/PySpark-Product-Categories.git
    cd PySpark-Product-Categories
 
+   ```
 
 2. Open a terminal (PowerShell or CMD) in the project directory.
 
@@ -25,6 +26,8 @@ This project demonstrates how to use PySpark to join products with categories an
 
    ```bash
    python -m venv venv
+   ```
+
 4. Activate the virtual environment:
 
 venv\scripts\activate
@@ -33,15 +36,17 @@ On PowerShell:
 
 .\venv\Scripts\Activate.ps1
 
-
 On CMD:
 
 .\venv\Scripts\activate.bat
 
-
 5. Install PySpark:
 
 pip install pyspark==3.3.2
+
+6. Install the required dependencies:
+
+pip install -r requirements.txt
 
 ## Running the Project
 
@@ -50,23 +55,23 @@ Run the main script with:
 python run.py
 
 ## You should see output showing products matched with categories and products without categories.
+
 📦 Product - Category pairs:
 +------------+-------------+
 |product_name|category_name|
 +------------+-------------+
-|Milk        |Dairy        |
-|Bread       |Bakery       |
-|Apples      |Fruits       |
-|Apples      |Bakery       |
+|Milk |Dairy |
+|Bread |Bakery |
+|Apples |Fruits |
+|Apples |Bakery |
 +------------+-------------+
 
 🚫 Products without category:
 +------------+
 |product_name|
 +------------+
-|Tea         |
+|Tea |
 +------------+
-
 
 ## Troubleshooting
 
